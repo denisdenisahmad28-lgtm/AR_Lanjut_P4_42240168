@@ -1,0 +1,11 @@
+{
+  "device_id": "QUADKEY-NODE-01",
+  "mahasiswa_nama": "Ahmad Denis Fayumi",
+  "mahasiswa_nim": "42240168",
+  "status_alarm": "AMAN",
+  "pesan": "Unit terpantau normal dari Cloud Endpoint",
+  "model_scale": 0.18,
+  "latitude": -6.71553,
+  "longitude": 108.55221,
+  "updated_at": "2026-12-13T10:00:00+07:00"
+}
